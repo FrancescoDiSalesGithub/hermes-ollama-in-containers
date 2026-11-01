@@ -1,0 +1,11 @@
+version: '3.6'
+services:
+  ollama:
+    container_name: ollama
+    image: ollama/ollama
+    ports:
+      - 11434:11434
+  hermes:
+    container_name: hermes
+    tty: true
+    image: nousresearch/hermes-agent:latest
