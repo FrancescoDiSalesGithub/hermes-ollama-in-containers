@@ -9,3 +9,5 @@ services:
     container_name: hermes
     tty: true
     image: nousresearch/hermes-agent:latest
+    volumes:
+      - "./data:/opt/hermes/data/userdata"
