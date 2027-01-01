@@ -20,7 +20,7 @@ When you are in the hermes container run:
 hermes model
 ```
 
-a guided setup will start and it will let you configure your hermes agent and then run the command:
+a guided setup will start and it will let you configure your hermes agent, after the wizard configuration, run the command:
 ```
 hermes
 ```
