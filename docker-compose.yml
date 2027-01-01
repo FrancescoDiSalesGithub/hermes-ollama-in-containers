@@ -10,4 +10,4 @@ services:
     tty: true
     image: nousresearch/hermes-agent:latest
     volumes:
-      - "./data:/opt/hermes/data/userdata"
+      - "./data:/opt/data/userdata"
